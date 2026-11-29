@@ -1,0 +1,10 @@
+{
+	"name": "LS_Adls",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://utkarshmetaproject.dfs.core.windows.net/"
+		}
+	}
+}
